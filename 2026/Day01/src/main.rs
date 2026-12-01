@@ -23,7 +23,7 @@ fn main() {
         result1 = result1 * ordered[i].0.parse::<i64>().expect("Not a valid Number!");
     }
 
-    ordered.sort_by(|a, b| a.1.cmp(b.1));
+    ordered.reverse();
 
     let mut result2 = 1;
     for i in 0..=2 {
