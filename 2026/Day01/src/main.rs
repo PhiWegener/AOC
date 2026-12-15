@@ -30,7 +30,7 @@ fn main() {
         result2 = result2 * ordered[i].0.parse::<i64>().expect("Not a valid Number!");
     }
 
-    println!("Ergebnis 1: {}", result1);
-    println!("Ergebnis 2: {}", result2);
+    println!("Part1: {}", result1);
+    println!("Part2: {}", result2);
     println!("Laufzeit: {:?}", start.elapsed());
 }

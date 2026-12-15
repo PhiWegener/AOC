@@ -12,6 +12,6 @@ fn main() {
     println!("Laufzeit: {:?}", start.elapsed());
 
     let start = Instant::now();
-    println!("Part1: {}", part2::solve(input));
+    println!("Part2: {}", part2::solve(input));
     println!("Laufzeit: {:?}", start.elapsed());
 }
