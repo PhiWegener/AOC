@@ -1,6 +1,6 @@
 use std::collections::HashSet;
 
-pub fn solve(input: &str) -> i32{
+pub fn solve(input: &str) -> i32 {
     let mut trees: Vec<(i32, i32)> = Vec::new();
     let mut trees_set: HashSet<(i32, i32)> = HashSet::new();
     for (y, line) in input.lines().enumerate() {
@@ -25,7 +25,7 @@ pub fn solve(input: &str) -> i32{
             let dy = tree_pos_b.1 - tree_pos_a.1;
             let dist_vec = (-dy, dx);
             let tree_pos_c = (tree_pos_a.0 - dist_vec.0, tree_pos_a.1 - dist_vec.1);
-            if !trees_set.contains(&tree_pos_c){
+            if !trees_set.contains(&tree_pos_c) {
                 continue;
             }
             let tree_pos_d = (tree_pos_b.0 - dist_vec.0, tree_pos_b.1 - dist_vec.1);
@@ -36,5 +36,5 @@ pub fn solve(input: &str) -> i32{
         }
     }
     // println!("{squares}");
-    return squares;
+    squares
 }

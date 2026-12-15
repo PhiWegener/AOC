@@ -8,12 +8,12 @@ pub fn solve(input: &str) -> i32 {
     let mut steps = 0;
     let mut current_char = 'r';
     let mut chars: HashMap<char, i32> = HashMap::new();
-    
+
     for &color in &color_pos {
         chars.insert(color, 0);
-    } 
+    }
 
-    for letter in input.trim().chars(){
+    for letter in input.trim().chars() {
         chars.insert(letter, chars[&letter] + 1);
     }
 
@@ -29,7 +29,7 @@ pub fn solve(input: &str) -> i32 {
         for &letter in &color_pos {
             let next_char_pos = color_pos.iter().position(|&c| c == letter).unwrap();
             if cur_char_pos < next_char_pos {
-                pot_distances.push((letter, next_char_pos - cur_char_pos));    
+                pot_distances.push((letter, next_char_pos - cur_char_pos));
             } else if cur_char_pos > next_char_pos {
                 pot_distances.push((letter, 6 - cur_char_pos + next_char_pos));
             }

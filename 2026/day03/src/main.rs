@@ -10,7 +10,6 @@ fn main() {
     let start = Instant::now();
     println!("Part1: {}", part1::solve(input));
     println!("Laufzeit: {:?}", start.elapsed());
-    
 
     let start = Instant::now();
     println!("Part1: {}", part2::solve(input));

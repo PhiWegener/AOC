@@ -1,4 +1,4 @@
-pub fn solve(input: &str) -> i32{
+pub fn solve(input: &str) -> i32 {
     let mut trees: Vec<Vec<i32>> = Vec::new();
     for line in input.lines() {
         let mut row: Vec<i32> = Vec::new();
