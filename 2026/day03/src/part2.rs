@@ -24,11 +24,11 @@ pub fn solve(input: &str) -> i32 {
             let dx = tree_pos_b.0 - tree_pos_a.0;
             let dy = tree_pos_b.1 - tree_pos_a.1;
             let dist_vec = (-dy, dx);
-            let tree_pos_c = (tree_pos_a.0 - dist_vec.0, tree_pos_a.1 - dist_vec.1);
+            let tree_pos_c = (tree_pos_a.0 + dist_vec.0, tree_pos_a.1 + dist_vec.1);
             if !trees_set.contains(&tree_pos_c) {
                 continue;
             }
-            let tree_pos_d = (tree_pos_b.0 - dist_vec.0, tree_pos_b.1 - dist_vec.1);
+            let tree_pos_d = (tree_pos_b.0 + dist_vec.0, tree_pos_b.1 + dist_vec.1);
             if !trees_set.contains(&tree_pos_d) {
                 continue;
             }
