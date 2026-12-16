@@ -98,17 +98,28 @@ fn multiply(input: i32, number_to_multiply: &str) -> i32 {
     return input * multiplier;
 }
 fn devide(input: i32, number_to_devide: &str) -> i32 {
-    let devider: i32 = number_to_devide.trim_matches(|c| c == '/').parse().unwrap();
+    let devider: i32 = number_to_devide
+    .trim_matches(|c| c == '/')
+    .parse()
+    .unwrap();
     return input / devider;
 }
 fn swap(input: i32, numbers_to_swap: &str) -> i32 {
-    let (orig_number, swap_number) = numbers_to_swap.split_once("->").unwrap();
-    let inputstr = input.to_string().replace(orig_number, swap_number);
-    return inputstr.parse().unwrap();
+    let (orig_number, swap_number) = numbers_to_swap
+    .split_once("->")
+    .unwrap();
+    let inputstr = input
+    .to_string()
+    .replace(orig_number, swap_number);
+    return inputstr
+    .parse()
+    .unwrap();
 }
 fn oct(input: i32) -> i32 {
     let octal = format!("{:o}", input);
-    return octal.parse().unwrap();
+    return octal
+    .parse()
+    .unwrap();
 }
 fn bksp(input: i32) -> i32 {
     return input / 10;
